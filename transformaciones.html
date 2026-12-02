@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Final - Transformaciones Lineales</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #ffffff;
+            color: #222222;
+        }
+        h1 {
+            font-size: 20px;
+            margin-bottom: 5px;
+        }
+        p.subtitulo {
+            font-size: 14px;
+            color: #555555;
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+        .contenedor {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+        .panel-izquierdo {
+            width: 340px;
+            border: 1px solid #cccccc;
+            padding: 15px;
+        }
+        .panel-derecho {
+            border: 1px solid #cccccc;
+            padding: 15px;
+        }
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 6px;
+            font-size: 14px;
+        }
+        select, input, button {
+            padding: 6px;
+            font-size: 14px;
+            margin-bottom: 12px;
+        }
+        select {
+            width: 100%;
+        }
+        .caja-matriz {
+            background-color: #f4f4f4;
+            border: 1px solid #dddddd;
+            padding: 10px;
+            font-family: monospace;
+            font-size: 15px;
+            margin-bottom: 15px;
+            white-space: pre;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 13px;
+            text-align: center;
+        }
+        th, td {
+            border: 1px solid #cccccc;
+            padding: 6px;
+        }
+        th {
+            background-color: #f0f0f0;
+        }
+        canvas {
+            border: 1px solid #999999;
+            display: block;
+        }
+        .leyenda {
+            margin-top: 10px;
+            font-size: 13px;
+        }
+        .azul { color: #0055cc; font-weight: bold; }
+        .rojo { color: #cc0000; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <h1>Transformaciones Lineales en R²</h1>
+    <p class="subtitulo">Álgebra Lineal - Unidad 5 | Visualización matricial de polígonos</p>
+
+    <div class="contenedor">
+        <div class="panel-izquierdo">
+            <label for="transformacion">Selecciona una transformación:</label>
+            <select id="transformacion" onchange="actualizarVista()">
+                <option value="identidad">Identidad (Figura original)</option>
+                <option value="rotacion90">Rotación 90° (antihorario)</option>
+                <option value="rotacion45">Rotación 45° (antihorario)</option>
+                <option value="reflexionX">Reflexión respecto al eje X</option>
+                <option value="reflexionY">Reflexión respecto al eje Y</option>
+                <option value="dilatacion">Dilatación (k = 2)</option>
+                <option value="contraccion">Contracción (k = 0.5)</option>
+                <option value="cero">Dilatación factor k = 0 (Núcleo = R²)</option>
+                <option value="proyeccionX">Proyección sobre eje X: T(x,y) = (x,0)</option>
+                <option value="comp_rot_ref">Composición 1: Primero Rotar 90°, luego Reflejar X (Fx · R90)</option>
+                <option value="comp_ref_rot">Composición 2: Primero Reflejar X, luego Rotar 90° (R90 · Fx)</option>
+                <option value="traslacion">Traslación: T(x,y) = (x + 2, y) [No lineal]</option>
+            </select>
+
+            <label>Matriz / Regla aplicada:</label>
+            <div class="caja-matriz" id="info-matriz">[ 1   0 ]
+[ 0   1 ]</div>
+
+            <label>Coordenadas de los vértices:</label>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Vértice</th>
+                        <th>Original (x, y)</th>
+                        <th>Transformado (x', y')</th>
+                    </tr>
+                </thead>
+                <tbody id="tabla-coordenadas">
+                </tbody>
+            </table>
+        </div>
+
+        <div class="panel-derecho">
+            <canvas id="plano" width="500" height="500"></canvas>
+            <div class="leyenda">
+                <span class="azul">■ Figura Original</span> &nbsp;&nbsp;|&nbsp;&nbsp; 
+                <span class="rojo">■ Figura Transformada</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="transformaciones.js"></script>
+</body>
+</html>
