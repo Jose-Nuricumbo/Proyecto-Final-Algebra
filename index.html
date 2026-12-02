@@ -3,65 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <title>Proyecto Algebra Lineal</title>
-    <style>
-        body
-        {
-            font-family: Arial, sans-serif;
-            margin: 20px;
-        }
-        .contenedor
-        {
-            display: flex;
-            gap: 20px;
-        }
-        .controles
-        {
-            width: 320px;
-            border: 1px solid #ccc;
-            padding: 15px;
-        }
-        .grafica
-        {
-            border: 1px solid #ccc;
-            padding: 15px;
-        }
-        select
-        {
-            width: 100%;
-            padding: 5px;
-            margin-top: 5px;
-            margin-bottom: 15px;
-        }
-        pre
-        {
-            background: #f2f2f2;
-            padding: 10px;
-            border: 1px solid #ddd;
-            font-size: 14px;
-        }
-        table
-        {
-            width: 100%;
-            border-collapse: collapse;
-            margin-top: 10px;
-            font-size: 13px;
-            text-align: center;
-        }
-        th, td
-        {
-            border: 1px solid #ccc;
-            padding: 5px;
-        }
-        canvas
-        {
-            border: 1px solid #888;
-        }
-    </style>
+    <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
 
-    <h2>Transformaciones Lineales en R2</h2>
-    <p>Unidad 5 - Algebra Lineal</p>
+    <div class="encabezado">
+        <h2>Transformaciones Lineales en R2</h2>
+        <p>Unidad 5 - Algebra Lineal</p>
+    </div>
 
     <div class="contenedor">
         <div class="controles">
@@ -100,9 +49,9 @@
 
         <div class="grafica">
             <canvas id="canvas" width="480" height="480"></canvas>
-            <p style="font-size: 13px;">
-                <span style="color: blue;">Azul: Original</span> | 
-                <span style="color: red;">Rojo: Transformada</span>
+            <p class="leyenda">
+                <span style="color: blue;"><b>Azul:</b> Original</span> &nbsp;|&nbsp; 
+                <span style="color: red;"><b>Rojo:</b> Transformada</span>
             </p>
         </div>
     </div>
