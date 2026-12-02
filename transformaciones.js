@@ -81,10 +81,10 @@ function dibujar(nuevosPuntos)
         }
     }
 
-    // Dibujar figura original (azul)
+    // Dibuja figura original (azul)
     trazar(ctx, puntos, "blue", "rgba(0, 0, 255, 0.1)", centro, escala);
 
-    // Dibujar figura transformada (rojo)
+    // Dibuja figura transformada (rojo)
     trazar(ctx, nuevosPuntos, "red", "rgba(255, 0, 0, 0.15)", centro, escala);
 }
 
