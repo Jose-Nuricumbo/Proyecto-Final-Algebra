@@ -7,52 +7,54 @@
 </head>
 <body>
 
-    <div class="encabezado">
-        <h2>Transformaciones Lineales en R2</h2>
-        <p>Unidad 5 - Algebra Lineal</p>
-    </div>
-
-    <div class="contenedor">
-        <div class="controles">
-            <label><b>Transformacion:</b></label>
-            <select id="opcion" onchange="calcular()">
-                <option value="identidad">Identidad (Original)</option>
-                <option value="rot90">Rotacion 90 grados</option>
-                <option value="rot45">Rotacion 45 grados</option>
-                <option value="refX">Reflexion eje X</option>
-                <option value="refY">Reflexion eje Y</option>
-                <option value="dilatacion">Dilatacion (k = 2)</option>
-                <option value="contraccion">Contraccion (k = 0.5)</option>
-                <option value="cero">Dilatacion (k = 0)</option>
-                <option value="proyX">Proyeccion eje X: (x, 0)</option>
-                <option value="comp1">Composicion: Rotar 90 y Reflejar X (Fx * R90)</option>
-                <option value="comp2">Composicion: Reflejar X y Rotar 90 (R90 * Fx)</option>
-                <option value="traslacion">Traslacion: (x + 2, y) [No lineal]</option>
-            </select>
-
-            <label><b>Matriz utilizada:</b></label>
-            <pre id="matrizTxt">[ 1  0 ]
-[ 0  1 ]</pre>
-
-            <label><b>Coordenadas:</b></label>
-            <table>
-                <thead>
-                    <tr>
-                        <th>Punto</th>
-                        <th>Original</th>
-                        <th>Resultado</th>
-                    </tr>
-                </thead>
-                <tbody id="tablaPuntos"></tbody>
-            </table>
+    <div class="recuadro">
+        <div class="encabezado">
+            <h2>Transformaciones Lineales en R2</h2>
+            <p>Unidad 5 - Algebra Lineal</p>
         </div>
 
-        <div class="grafica">
-            <canvas id="canvas" width="480" height="480"></canvas>
-            <p class="leyenda">
-                <span style="color: blue;"><b>Azul:</b> Original</span> &nbsp;|&nbsp; 
-                <span style="color: red;"><b>Rojo:</b> Transformada</span>
-            </p>
+        <div class="contenedor">
+            <div class="controles">
+                <label><b>Transformacion:</b></label>
+                <select id="opcion" onchange="calcular()">
+                    <option value="identidad">Identidad (Original)</option>
+                    <option value="rot90">Rotacion 90 grados</option>
+                    <option value="rot45">Rotacion 45 grados</option>
+                    <option value="refX">Reflexion eje X</option>
+                    <option value="refY">Reflexion eje Y</option>
+                    <option value="dilatacion">Dilatacion (k = 2)</option>
+                    <option value="contraccion">Contraccion (k = 0.5)</option>
+                    <option value="cero">Dilatacion (k = 0)</option>
+                    <option value="proyX">Proyeccion eje X: (x, 0)</option>
+                    <option value="comp1">Composicion: Rotar 90 y Reflejar X (Fx * R90)</option>
+                    <option value="comp2">Composicion: Reflejar X y Rotar 90 (R90 * Fx)</option>
+                    <option value="traslacion">Traslacion: (x + 2, y) [No lineal]</option>
+                </select>
+
+                <label><b>Matriz utilizada:</b></label>
+                <pre id="matrizTxt">[ 1  0 ]
+[ 0  1 ]</pre>
+
+                <label><b>Coordenadas:</b></label>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Punto</th>
+                            <th>Original</th>
+                            <th>Resultado</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tablaPuntos"></tbody>
+                </table>
+            </div>
+
+            <div class="grafica">
+                <canvas id="canvas" width="480" height="480"></canvas>
+                <p class="leyenda">
+                    <span style="color: blue;"><b>Azul:</b> Original</span> &nbsp;|&nbsp; 
+                    <span style="color: red;"><b>Rojo:</b> Transformada</span>
+                </p>
+            </div>
         </div>
     </div>
 
