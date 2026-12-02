@@ -38,24 +38,24 @@ function dibujar(nuevosPuntos)
 {
     const canvas = document.getElementById("canvas");
     const ctx = canvas.getContext("2d");
-    const centro = 240;
-    const escala = 34;
+    const centro = 280;
+    const escala = 40;
 
-    ctx.clearRect(0, 0, 480, 480);
+    ctx.clearRect(0, 0, 560, 560);
 
     // Cuadricula
     ctx.strokeStyle = "#e5e5e5";
     ctx.lineWidth = 1;
-    for (let i = 0; i <= 480; i += escala)
+    for (let i = 0; i <= 560; i += escala)
     {
         ctx.beginPath();
         ctx.moveTo(i, 0);
-        ctx.lineTo(i, 480);
+        ctx.lineTo(i, 560);
         ctx.stroke();
 
         ctx.beginPath();
         ctx.moveTo(0, i);
-        ctx.lineTo(480, i);
+        ctx.lineTo(560, i);
         ctx.stroke();
     }
 
@@ -64,9 +64,9 @@ function dibujar(nuevosPuntos)
     ctx.lineWidth = 1.5;
     ctx.beginPath();
     ctx.moveTo(0, centro);
-    ctx.lineTo(480, centro);
+    ctx.lineTo(560, centro);
     ctx.moveTo(centro, 0);
-    ctx.lineTo(centro, 480);
+    ctx.lineTo(centro, 560);
     ctx.stroke();
 
     // Numeros en los ejes
@@ -81,10 +81,10 @@ function dibujar(nuevosPuntos)
         }
     }
 
-    // Dibuja figura original (azul)
+    // Dibujar figura original (azul)
     trazar(ctx, puntos, "blue", "rgba(0, 0, 255, 0.1)", centro, escala);
 
-    // Dibuja figura transformada (rojo)
+    // Dibujar figura transformada (rojo)
     trazar(ctx, nuevosPuntos, "red", "rgba(255, 0, 0, 0.15)", centro, escala);
 }
 
