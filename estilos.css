@@ -7,24 +7,28 @@ body
 {
     font-family: system-ui, -apple-system, sans-serif;
     margin: 0;
-    padding: 30px 20px;
+    padding: 20px;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
     background-color: #f4f4f4;
     color: #111111;
 }
 
 .recuadro
 {
-    max-width: 920px;
-    margin: 0 auto;
+    width: 100%;
+    max-width: 1060px;
     background-color: #ffffff;
     border: 1px solid #d4d4d4;
     border-radius: 6px;
-    padding: 28px 32px;
+    padding: 32px 38px;
 }
 
 .encabezado
 {
-    margin-bottom: 24px;
+    margin-bottom: 26px;
     padding-bottom: 14px;
     border-bottom: 1px solid #e5e5e5;
 }
@@ -32,7 +36,7 @@ body
 .encabezado h2
 {
     margin: 0 0 4px 0;
-    font-size: 20px;
+    font-size: 22px;
     font-weight: 600;
 }
 
@@ -46,13 +50,13 @@ body
 .contenedor
 {
     display: flex;
-    gap: 30px;
+    gap: 36px;
     align-items: flex-start;
 }
 
 .controles
 {
-    width: 310px;
+    width: 360px;
     flex-shrink: 0;
 }
 
@@ -67,7 +71,7 @@ body
 label
 {
     display: block;
-    font-size: 13px;
+    font-size: 14px;
     color: #444444;
     margin-bottom: 6px;
 }
@@ -75,8 +79,8 @@ label
 select
 {
     width: 100%;
-    padding: 8px 10px;
-    margin-bottom: 20px;
+    padding: 9px 10px;
+    margin-bottom: 22px;
     border: 1px solid #cccccc;
     border-radius: 4px;
     background-color: #fafafa;
@@ -87,27 +91,27 @@ select
 pre
 {
     background-color: #f7f7f7;
-    padding: 12px;
+    padding: 14px;
     border: 1px solid #e5e5e5;
     border-radius: 4px;
     font-family: monospace;
-    font-size: 14px;
+    font-size: 15px;
     margin-top: 0;
-    margin-bottom: 20px;
+    margin-bottom: 22px;
 }
 
 table
 {
     width: 100%;
     border-collapse: collapse;
-    font-size: 13px;
+    font-size: 14px;
     text-align: center;
 }
 
 th
 {
     border-bottom: 2px solid #dddddd;
-    padding: 8px 4px;
+    padding: 9px 4px;
     font-weight: 600;
     color: #333333;
 }
@@ -115,7 +119,7 @@ th
 td
 {
     border-bottom: 1px solid #eeeeee;
-    padding: 7px 4px;
+    padding: 8px 4px;
 }
 
 canvas
@@ -126,7 +130,7 @@ canvas
 
 .leyenda
 {
-    margin-top: 12px;
-    font-size: 13px;
+    margin-top: 14px;
+    font-size: 14px;
     color: #555555;
 }
