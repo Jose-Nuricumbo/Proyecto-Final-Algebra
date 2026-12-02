@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Proyecto Algebra Lineal</title>
+    <style>
+        body
+        {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        .contenedor
+        {
+            display: flex;
+            gap: 20px;
+        }
+        .controles
+        {
+            width: 320px;
+            border: 1px solid #ccc;
+            padding: 15px;
+        }
+        .grafica
+        {
+            border: 1px solid #ccc;
+            padding: 15px;
+        }
+        select
+        {
+            width: 100%;
+            padding: 5px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+        }
+        pre
+        {
+            background: #f2f2f2;
+            padding: 10px;
+            border: 1px solid #ddd;
+            font-size: 14px;
+        }
+        table
+        {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+            font-size: 13px;
+            text-align: center;
+        }
+        th, td
+        {
+            border: 1px solid #ccc;
+            padding: 5px;
+        }
+        canvas
+        {
+            border: 1px solid #888;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Transformaciones Lineales en R2</h2>
+    <p>Unidad 5 - Algebra Lineal</p>
+
+    <div class="contenedor">
+        <div class="controles">
+            <label><b>Transformacion:</b></label>
+            <select id="opcion" onchange="calcular()">
+                <option value="identidad">Identidad (Original)</option>
+                <option value="rot90">Rotacion 90 grados</option>
+                <option value="rot45">Rotacion 45 grados</option>
+                <option value="refX">Reflexion eje X</option>
+                <option value="refY">Reflexion eje Y</option>
+                <option value="dilatacion">Dilatacion (k = 2)</option>
+                <option value="contraccion">Contraccion (k = 0.5)</option>
+                <option value="cero">Dilatacion (k = 0)</option>
+                <option value="proyX">Proyeccion eje X: (x, 0)</option>
+                <option value="comp1">Composicion: Rotar 90 y Reflejar X (Fx * R90)</option>
+                <option value="comp2">Composicion: Reflejar X y Rotar 90 (R90 * Fx)</option>
+                <option value="traslacion">Traslacion: (x + 2, y) [No lineal]</option>
+            </select>
+
+            <label><b>Matriz utilizada:</b></label>
+            <pre id="matrizTxt">[ 1  0 ]
+[ 0  1 ]</pre>
+
+            <label><b>Coordenadas:</b></label>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Punto</th>
+                        <th>Original</th>
+                        <th>Resultado</th>
+                    </tr>
+                </thead>
+                <tbody id="tablaPuntos"></tbody>
+            </table>
+        </div>
+
+        <div class="grafica">
+            <canvas id="canvas" width="480" height="480"></canvas>
+            <p style="font-size: 13px;">
+                <span style="color: blue;">Azul: Original</span> | 
+                <span style="color: red;">Rojo: Transformada</span>
+            </p>
+        </div>
+    </div>
+
+    <script src="transformaciones.js"></script>
+</body>
+</html>
