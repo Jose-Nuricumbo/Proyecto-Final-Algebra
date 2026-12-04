@@ -1,0 +1,136 @@
+*
+{
+    box-sizing: border-box;
+}
+
+body
+{
+    font-family: system-ui, -apple-system, sans-serif;
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f4f4f4;
+    color: #111111;
+}
+
+.recuadro
+{
+    width: 100%;
+    max-width: 1060px;
+    background-color: #ffffff;
+    border: 1px solid #d4d4d4;
+    border-radius: 6px;
+    padding: 32px 38px;
+}
+
+.encabezado
+{
+    margin-bottom: 26px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.encabezado h2
+{
+    margin: 0 0 4px 0;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.encabezado p
+{
+    margin: 0;
+    color: #666666;
+    font-size: 14px;
+}
+
+.contenedor
+{
+    display: flex;
+    gap: 36px;
+    align-items: flex-start;
+}
+
+.controles
+{
+    width: 360px;
+    flex-shrink: 0;
+}
+
+.grafica
+{
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+label
+{
+    display: block;
+    font-size: 14px;
+    color: #444444;
+    margin-bottom: 6px;
+}
+
+select
+{
+    width: 100%;
+    padding: 9px 10px;
+    margin-bottom: 22px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    background-color: #fafafa;
+    font-size: 14px;
+    color: #111111;
+}
+
+pre
+{
+    background-color: #f7f7f7;
+    padding: 14px;
+    border: 1px solid #e5e5e5;
+    border-radius: 4px;
+    font-family: monospace;
+    font-size: 15px;
+    margin-top: 0;
+    margin-bottom: 22px;
+}
+
+table
+{
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    text-align: center;
+}
+
+th
+{
+    border-bottom: 2px solid #dddddd;
+    padding: 9px 4px;
+    font-weight: 600;
+    color: #333333;
+}
+
+td
+{
+    border-bottom: 1px solid #eeeeee;
+    padding: 8px 4px;
+}
+
+canvas
+{
+    border: 1px solid #d4d4d4;
+    background-color: #ffffff;
+}
+
+.leyenda
+{
+    margin-top: 14px;
+    font-size: 14px;
+    color: #555555;
+}
