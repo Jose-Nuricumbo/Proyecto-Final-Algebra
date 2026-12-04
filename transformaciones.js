@@ -1,11 +1,9 @@
-// Figura en forma de L
+// Cuadrilatero asimetrico A(1,1), B(4,1), C(3,3), D(1,2)
 const puntos = [
-    { nombre: "A", x: 0, y: 0 },
-    { nombre: "B", x: 2, y: 0 },
-    { nombre: "C", x: 2, y: 1 },
-    { nombre: "D", x: 1, y: 1 },
-    { nombre: "E", x: 1, y: 3 },
-    { nombre: "F", x: 0, y: 3 }
+    { nombre: "A", x: 1, y: 1 },
+    { nombre: "B", x: 4, y: 1 },
+    { nombre: "C", x: 3, y: 3 },
+    { nombre: "D", x: 1, y: 2 }
 ];
 
 function multiplicar(matriz, x, y)
@@ -161,8 +159,8 @@ function calcular()
     }
     else if (op === "dilatacion")
     {
-        matriz = [[2, 0], [0, 2]];
-        cajaMatriz.textContent = "[ 2   0 ]\n[ 0   2 ]";
+        matriz = [[1.5, 0], [0, 1.5]];
+        cajaMatriz.textContent = "[ 1.5   0  ]\n[  0   1.5 ]";
     }
     else if (op === "contraccion")
     {
